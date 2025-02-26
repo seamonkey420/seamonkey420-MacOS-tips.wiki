@@ -11,6 +11,7 @@ The instructions, in case the web link goes down:
 Open up terminal in MacOS
 
 `mkdir -p ~/Library/KeyBindings`
+
 `nano ~/Library/KeyBindings/DefaultKeyBinding.dict`
 
 The seasoned programmer could just go vi ~/Library/KeyBindings/DefaultKeyBinding.dict or more likely vim, but for the rest of us, nano works like a regular text editor:  nano ~/Library/KeyBindings/DefaultKeyBinding.dict

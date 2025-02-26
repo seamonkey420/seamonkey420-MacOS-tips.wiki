@@ -12,3 +12,5 @@ _Started Feb 2025 using my 2021 Macbook Pro 14" M1 Max._
 * [Home and End Keys, making them like in windows!](https://github.com/seamonkey420/seamonkey420-MacOS-tips/wiki/Home-and-End-Keys,-making-them-like-in-windows!)
 
 * [Custom ringtones alerts for MacOS (location, type, etc)](https://github.com/seamonkey420/seamonkey420-MacOS-tips/wiki/Custom-ringtones-alerts-for-MacOS-(location,-type,-etc))
+
+* [Integrate YT‐DLP into MacOS as a Service (youtube‐dlp)](https://github.com/seamonkey420/seamonkey420-MacOS-tips/wiki/Integrate-YT%E2%80%90DLP-into-MacOS-as-a-Service-(youtube%E2%80%90dlp))

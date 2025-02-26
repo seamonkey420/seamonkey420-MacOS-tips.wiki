@@ -10,4 +10,10 @@
 
 * [MKVToolnix](https://formulae.brew.sh/formula/mkvtoolnix#default) - Great multi-plexing/transcoding video app. I use it and ffmpeg to extract and create ac3 audio tracks for media that only has eac since my receiver only does ac3 vs eac. 
 
+* [FFMpeg](https://formulae.brew.sh/formula/ffmpeg) - Another excellent open source video encoding/transcoding app. I use this with automator to make converting/extracting any file a right-click away. Command line based only (no gui)
+
+* [YT-DLP (Youtube downloader)](https://formulae.brew.sh/formula/yt-dlp#default) - Youtube downloader thats updated regularly.  See my guide on setting up an automator service to instantly download youtube vids with yt-dlp. Command line based only (no gui).
+
+* Shortcuts - MacOS app. I use it with Apple Home to replicate Amazon Echo routines and voice feedback (ie have Siri tell me weather, forcecast, greet me, price of stocks/crypto, etc) and turn on lights/cameras/etc.  Powerful once you tinker a bit!
+
 More to be added in near future!

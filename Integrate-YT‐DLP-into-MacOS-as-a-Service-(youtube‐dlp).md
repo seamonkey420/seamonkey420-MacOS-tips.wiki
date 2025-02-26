@@ -20,7 +20,7 @@ https://formulae.brew.sh/formula/yt-dlp#default
 
 * Fill in the text to something like Youtube URL to Download?, etc.
 
-* Next, we need to add a "Run Shell Script" action.  Drag it over and then paste the below code in. You will need to update it to your setup (mainly just the download url twice)
+* Next, we need to add a "Run Shell Script" action.  Drag it over and then paste the below code in. You will need to update it to your setup (mainly just the download url twice).  Be sure to replace **username** with your **username**!
 
 <img width="373" alt="image" src="https://github.com/user-attachments/assets/915d3bca-be10-4e4c-bde0-64d6ad859ed3" />
 

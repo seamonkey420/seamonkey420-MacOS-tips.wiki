@@ -1,3 +1,5 @@
+### This will change how the End and Home keys work in MacOS, makes them work how they do in Windows.
+
 Found on the web (Not author/poster)
 
 Equivalent to windows in macos is:

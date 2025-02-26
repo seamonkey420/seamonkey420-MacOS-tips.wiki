@@ -1,4 +1,4 @@
-### Multi-Output Audio Devices, MacOS:
+### Multi-Output Audio Devices and MacOS:
 
 What is and why would i ever consider this?  Multi-output audio devices in MacOS basically let you control multiple devices as one. For example, I have two identical monitors that have built-in speakers and both have DDC controls that can be used by BetterDisplay (app that lets you tweak monitors in macos, recommended!!).  Or two other connected audio devices that you want to use at the same time either as the same channels or seperate.  For me I wanted to have my left monitor speakers be left channel and right monitor speakers be right channel and create a quasi-stereo setup.  So how do we do this? It's actually very easy once you know where to set it up and what app to use to control it.
 

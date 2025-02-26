@@ -13,36 +13,38 @@ Open up terminal in MacOS
 `mkdir -p ~/Library/KeyBindings
 nano ~/Library/KeyBindings/DefaultKeyBinding.dict`
 
-The seasoned programmer could just go vi ~/Library/KeyBindings/DefaultKeyBinding.dict or more likely vim, but for the rest of us, nano works like a regular text editor.
+The seasoned programmer could just go vi ~/Library/KeyBindings/DefaultKeyBinding.dict or more likely vim, but for the rest of us, nano works like a regular text editor:  nano ~/Library/KeyBindings/DefaultKeyBinding.dict
  
 In the empty file you just opened, copy and paste the following:
+
 `{
 /* Remap Home / End keys */
- 
+
 /* Home Button*/
 "\UF729" = "moveToBeginningOfLine:";
- 
+
 /* End Button */
 "\UF72B" = "moveToEndOfLine:";
- 
+
 /* Shift + Home Button */
 "$\UF729" = "moveToBeginningOfLineAndModifySelection:";
- 
+
 /* Shift + End Button */
 "$\UF72B" = "moveToEndOfLineAndModifySelection:";
- 
+
 /* Ctrl + Home Button */
 "^\UF729" = "moveToBeginningOfDocument:";
- 
+
 /* Ctrl + End Button */
 "^\UF72B" = "moveToEndOfDocument:";
- 
+
 /* Shift + Ctrl + Home Button */
 "$^\UF729" = "moveToBeginningOfDocumentAndModifySelection:";
- 
+
 /* Shift + Ctrl + End Button*/
 "$^\UF72B" = "moveToEndOfDocumentAndModifySelection:";
 }`
+
 
 Having pasted it into the file, press ctrl + x and answer with y when you get the question if you want to save.
  

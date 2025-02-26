@@ -2,6 +2,7 @@
 
 This is a dumping ground of my own personal tips, tweaks, hacks/work arounds for things related to MacOS. 
 Most are fixes to annoyances with MacOS and even some gaming tips for Heroic launcher. 
+
 _Started Feb 2025 using my 2021 Macbook Pro 14" M1 Max._
 
 * [Multi‐Output Audio and MacOS (Understanding, Using, Creating)](https://github.com/seamonkey420/seamonkey420-MacOS-tips/wiki/Multi%E2%80%90Output-Audio-and-MacOS-(Understanding,-Using,-Creating))

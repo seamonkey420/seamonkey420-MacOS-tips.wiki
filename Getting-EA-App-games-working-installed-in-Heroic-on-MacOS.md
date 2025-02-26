@@ -10,20 +10,20 @@ Run exe pre-install, choose the EAappInstaller.exe (get latest from ea)It will l
 
 ![image](https://github.com/user-attachments/assets/1797afaf-ce90-4f92-adfc-f4a65efb902d)
 
-![image](https://github.com/user-attachments/assets/2fe45d1a-8aff-4ddb-abfb-2e6cad59fcaa)
+![image](https://github.com/user-attachments/assets/c70a79c1-d915-4da7-ad69-83ca2a2b84a9)
 
 In the new game window, point the exe to the eadesktop.exe app and click on finish
 
-![image](https://github.com/user-attachments/assets/23ac1b35-ae9c-48fe-a281-0f8ac5471f2a)
+![image](https://github.com/user-attachments/assets/e9a6db9b-faa2-4d7d-aa15-ef309fc002ef)
 
 Fixing EA App after Install:
 
 In Heroic, right click on the EA App, go to Settings. At the bottom click on winetricks, then install the d3dcompiler_47 and dotnet48 in winetricks, the dotnet48 will take a few minutes and may show some errors, let it run until you see it shown in the "Installed Components" at the top.
-![image](https://github.com/user-attachments/assets/d5437bc9-c3ad-4348-bf1a-2fb320d7071b)
+![image](https://github.com/user-attachments/assets/e119f888-cf8b-461f-ba24-d66f9b536154)
 
 In the settings screen, make sure the wine crossover 23.7.1.1-1 for crossover/wine version is set, also check the "auto install/update dxvk on prefix"
 
-![image](https://github.com/user-attachments/assets/ae8b2f90-3872-414a-a03a-e57cc22ec77f)
+![image](https://github.com/user-attachments/assets/4e9c40bc-9614-4901-86e0-7d81edfe5557)
 
 Launch ea app in heroic, it will go through and do a repair on the install and this time it should actually load the ea desktop app. The d3dcompiler_47 is needed to display that dialog window and heroic's pre-installer doesn’t allow us to add that dll so this seems to work around it!!
 
@@ -53,6 +53,6 @@ You should now be able to launch your game w/ea app running in background! If yo
 
 I have confirmed this working so far with NFS Heat and Madden 22. I will try a few other games later tonight. Let me know if this worked for ya or not.
 
-![image](https://github.com/user-attachments/assets/b3615893-cba9-42ad-9236-a66f4069c204)
+![image](https://github.com/user-attachments/assets/f3e46ff4-3e43-4dfd-8eea-8e7e89506e5d)
 
-![image](https://github.com/user-attachments/assets/8eba6a68-66dd-4641-aff0-8b51e2caa54d)
+![image](https://github.com/user-attachments/assets/feb6b43e-76f8-4c3c-bac7-07ef80f4a5fa)

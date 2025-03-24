@@ -10,8 +10,6 @@ This quickie will show how to integrate youtube-dlp (aka YT-DLP) into your MacOS
 
 * Open up Automator, Create a new Quick Action.
 
-https://formulae.brew.sh/formula/yt-dlp#default
-
 * First add "Ask for Text" by clicking and dragging into the workflow window.
 
 <img width="373" src="https://github.com/user-attachments/assets/b3f4288e-b5b7-4944-a666-beaed06db326" />

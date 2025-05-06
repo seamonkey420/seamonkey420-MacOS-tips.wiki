@@ -11,7 +11,8 @@ _Started Feb 2025 using my 2021 Macbook Pro 14" M1 Max._
 
 * [Multi‐Output Audio and MacOS (Understanding, Using, Creating)](https://github.com/seamonkey420/seamonkey420-MacOS-tips/wiki/Multi%E2%80%90Output-Audio-and-MacOS-(Understanding,-Using,-Creating))
 
-* [Getting EA App games working installed in Heroic on MacOS](https://github.com/seamonkey420/seamonkey420-MacOS-tips/wiki/Getting-EA-App-games-working-installed-in-Heroic-on-MacOS)
+* [Getting EA App games working installed in Heroic on MacOS](https://github.com/seamonkey420/seamonkey420-MacOS-tips/wiki/Getting-EA-App-games-working-installed-in-Heroic-on-MacOS)  will leave up for now. Feb 25, 2025 as of MAY 6, 2025; THIS DOES NOT WORK ANYMORE. WHISKY DEV stopped developing whisky. If i find any work around, they will be posted here. leaving this up for historical purposes.
+
 
 * [Home and End Keys, making them like in windows!](https://github.com/seamonkey420/seamonkey420-MacOS-tips/wiki/Home-and-End-Keys,-making-them-like-in-windows!)
 
